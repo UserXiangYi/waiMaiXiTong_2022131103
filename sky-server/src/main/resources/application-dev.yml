@@ -1,0 +1,25 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: 123456
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    bucket-name: web-2334974178
+  redis:
+    host: localhost
+    port: 6379
+    database: 10
+  wechat:
+    appid: wx3cfdd89e86c9e177
+    secret: e168e843609c763461a2342514a0ab96
+#    mchid: 商户号
+#    mchSeriaNo: 证书序列号
+#    privateKeyFilePath: apiclient_key.pem所在路径
+#    apiV3Key: ${sky.wechat.apiV3Key} 解密的密钥，商户平台获得
+#    weChatPayCertFilePath: ${sky.wechat.weChatPayCertFilePath} 平台证书文件路径
+#    notifyUrl: ${sky.wechat.notifyUrl} 成功的回传地址
+#    refundNotifyUrl: ${sky.wechat.refundNotifyUrl} 失败的回传地址
